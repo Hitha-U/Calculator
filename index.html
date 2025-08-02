@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phone-like Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" disabled>
+    <div class="buttons">
+      <button onclick="clearDisplay()" class="orange">C</button>
+      <button onclick="appendValue('()')" class="orange">( )</button>
+      <button onclick="appendValue('%')" class="orange">%</button>
+      <button onclick="appendValue('/')" class="orange">÷</button>
+
+      <button onclick="appendValue('7')" class="green">7</button>
+      <button onclick="appendValue('8')" class="green">8</button>
+      <button onclick="appendValue('9')" class="green">9</button>
+      <button onclick="appendValue('*')" class="orange">×</button>
+
+      <button onclick="appendValue('4')" class="green">4</button>
+      <button onclick="appendValue('5')" class="green">5</button>
+      <button onclick="appendValue('6')" class="green">6</button>
+      <button onclick="appendValue('-')" class="orange">−</button>
+
+      <button onclick="appendValue('1')" class="green">1</button>
+      <button onclick="appendValue('2')" class="green">2</button>
+      <button onclick="appendValue('3')" class="green">3</button>
+      <button onclick="appendValue('+')" class="orange">+</button>
+
+      <button onclick="toggleSign()" class="green">+/-</button>
+      <button onclick="appendValue('0')" class="green">0</button>
+      <button onclick="appendValue('.')" class="green">.</button>
+      <button onclick="calculate()" id="equals">=</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
